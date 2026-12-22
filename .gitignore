@@ -1,0 +1,17 @@
+# Model weights are never committed
+models/
+*.gguf
+*.bin
+
+# Downloaded data and derived samples (rebuilt by `fetch-data`)
+data/
+
+# Local caches, server logs, KL reference logits
+cache/
+
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

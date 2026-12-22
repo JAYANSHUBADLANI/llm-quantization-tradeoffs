@@ -1,0 +1,20 @@
+[
+  {
+    "task": "mmlu",
+    "n": 500,
+    "reply_text_changed": 0,
+    "extracted_answer_changed": 0,
+    "correctness_changed": 0,
+    "accuracy_run1": 0.654,
+    "accuracy_run2": 0.654
+  },
+  {
+    "task": "gsm8k",
+    "n": 250,
+    "reply_text_changed": 0,
+    "extracted_answer_changed": 0,
+    "correctness_changed": 0,
+    "accuracy_run1": 0.84,
+    "accuracy_run2": 0.84
+  }
+]

@@ -1,0 +1,5 @@
+{"level": "F16", "backend": "cpu", "start": {"load_1min": 2.95, "on_ac_power": true}, "end": {"load_1min": 4.89, "on_ac_power": true}}
+{"level": "F16", "backend": "metal", "start": {"load_1min": 4.89, "on_ac_power": true}, "end": {"load_1min": 2.34, "on_ac_power": true}}
+{"level": "Q8_0", "backend": "cpu", "start": {"load_1min": 2.34, "on_ac_power": true}, "end": {"load_1min": 4.79, "on_ac_power": true}}
+{"level": "Q8_0", "backend": "metal", "start": {"load_1min": 4.79, "on_ac_power": true}, "end": {"load_1min": 3.25, "on_ac_power": true}}
+{"level": "Q6_K", "backend": "cpu", "start": {"load_1min": 3.25, "on_ac_power": true}, "end": {"load_1min": 4.24, "on_ac_power": true}}

@@ -1,0 +1,14 @@
+{"level": "F16", "backend": "cpu", "start": {"load_1min": 1.43, "on_ac_power": false}, "end": {"load_1min": 5.13, "on_ac_power": false}}
+{"level": "F16", "backend": "metal", "start": {"load_1min": 5.13, "on_ac_power": false}, "end": {"load_1min": 3.17, "on_ac_power": false}}
+{"level": "Q8_0", "backend": "cpu", "start": {"load_1min": 3.17, "on_ac_power": false}, "end": {"load_1min": 5.24, "on_ac_power": false}}
+{"level": "Q8_0", "backend": "metal", "start": {"load_1min": 5.24, "on_ac_power": false}, "end": {"load_1min": 4.51, "on_ac_power": false}}
+{"level": "Q6_K", "backend": "cpu", "start": {"load_1min": 4.51, "on_ac_power": false}, "end": {"load_1min": 5.01, "on_ac_power": true}}
+{"level": "Q6_K", "backend": "metal", "start": {"load_1min": 5.01, "on_ac_power": true}, "end": {"load_1min": 3.3, "on_ac_power": true}}
+{"level": "Q5_K_M", "backend": "cpu", "start": {"load_1min": 3.3, "on_ac_power": true}, "end": {"load_1min": 5.38, "on_ac_power": true}}
+{"level": "Q5_K_M", "backend": "metal", "start": {"load_1min": 5.38, "on_ac_power": true}, "end": {"load_1min": 4.43, "on_ac_power": true}}
+{"level": "Q4_K_M", "backend": "cpu", "start": {"load_1min": 4.43, "on_ac_power": true}, "end": {"load_1min": 4.71, "on_ac_power": true}}
+{"level": "Q4_K_M", "backend": "metal", "start": {"load_1min": 4.71, "on_ac_power": true}, "end": {"load_1min": 3.21, "on_ac_power": true}}
+{"level": "Q3_K_M", "backend": "cpu", "start": {"load_1min": 3.21, "on_ac_power": true}, "end": {"load_1min": 6.0, "on_ac_power": true}}
+{"level": "Q3_K_M", "backend": "metal", "start": {"load_1min": 6.0, "on_ac_power": true}, "end": {"load_1min": 4.11, "on_ac_power": true}}
+{"level": "Q2_K", "backend": "cpu", "start": {"load_1min": 4.11, "on_ac_power": true}, "end": {"load_1min": 5.67, "on_ac_power": true}}
+{"level": "Q2_K", "backend": "metal", "start": {"load_1min": 5.67, "on_ac_power": true}, "end": {"load_1min": 3.02, "on_ac_power": true}}

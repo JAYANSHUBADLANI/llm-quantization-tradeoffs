@@ -1,0 +1,86 @@
+[
+  {
+    "level": "F16",
+    "backend": "metal",
+    "max_rss_bytes": 7017775104,
+    "peak_footprint_bytes": 7093704584
+  },
+  {
+    "level": "F16",
+    "backend": "cpu",
+    "max_rss_bytes": 6940295168,
+    "peak_footprint_bytes": 7238424576
+  },
+  {
+    "level": "Q8_0",
+    "backend": "metal",
+    "max_rss_bytes": 3941498880,
+    "peak_footprint_bytes": 3887320688
+  },
+  {
+    "level": "Q8_0",
+    "backend": "cpu",
+    "max_rss_bytes": 4011048960,
+    "peak_footprint_bytes": 3943272168
+  },
+  {
+    "level": "Q6_K",
+    "backend": "metal",
+    "max_rss_bytes": 3120103424,
+    "peak_footprint_bytes": 3064548472
+  },
+  {
+    "level": "Q6_K",
+    "backend": "cpu",
+    "max_rss_bytes": 3192209408,
+    "peak_footprint_bytes": 3129330784
+  },
+  {
+    "level": "Q5_K_M",
+    "backend": "metal",
+    "max_rss_bytes": 2764439552,
+    "peak_footprint_bytes": 2709687152
+  },
+  {
+    "level": "Q5_K_M",
+    "backend": "cpu",
+    "max_rss_bytes": 2835365888,
+    "peak_footprint_bytes": 2774502304
+  },
+  {
+    "level": "Q4_K_M",
+    "backend": "metal",
+    "max_rss_bytes": 2430599168,
+    "peak_footprint_bytes": 2375780992
+  },
+  {
+    "level": "Q4_K_M",
+    "backend": "cpu",
+    "max_rss_bytes": 2501541888,
+    "peak_footprint_bytes": 2440514200
+  },
+  {
+    "level": "Q3_K_M",
+    "backend": "metal",
+    "max_rss_bytes": 2050310144,
+    "peak_footprint_bytes": 1994623304
+  },
+  {
+    "level": "Q3_K_M",
+    "backend": "cpu",
+    "max_rss_bytes": 2228404224,
+    "peak_footprint_bytes": 2169473496
+  },
+  {
+    "level": "Q2_K",
+    "backend": "metal",
+    "max_rss_bytes": 1703215104,
+    "peak_footprint_bytes": 1647183936
+  },
+  {
+    "level": "Q2_K",
+    "backend": "cpu",
+    "max_rss_bytes": 1875722240,
+    "peak_footprint_bytes": 1815513272
+  }
+]

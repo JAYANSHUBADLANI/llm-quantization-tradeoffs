@@ -1,0 +1,1 @@
+{"level": "Q6_K", "backend": "cpu", "start": {"load_1min": 1.49, "idle_pct": 98.52, "on_ac_power": true, "waited_s": 0}, "end": {"load_1min": 6.89, "idle_pct": 39.12, "on_ac_power": true}, "cooldown_s": 60}

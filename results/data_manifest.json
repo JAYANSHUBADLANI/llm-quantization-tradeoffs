@@ -1,0 +1,31 @@
+{
+  "datasets": {
+    "wikitext2_test": {
+      "url": "https://huggingface.co/api/datasets/Salesforce/wikitext/parquet/wikitext-2-raw-v1/test/0.parquet",
+      "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+      "bytes": 732610
+    },
+    "mmlu_test": {
+      "url": "https://huggingface.co/api/datasets/cais/mmlu/parquet/all/test/0.parquet",
+      "sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7",
+      "bytes": 3504718
+    },
+    "gsm8k_test": {
+      "url": "https://huggingface.co/api/datasets/openai/gsm8k/parquet/main/test/0.parquet",
+      "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+      "bytes": 419088
+    }
+  },
+  "samples": {
+    "seed": 20261204,
+    "mmlu": {
+      "population": 14042,
+      "n": 500,
+      "subjects": 57
+    },
+    "gsm8k": {
+      "population": 1319,
+      "n": 250
+    }
+  }
+}
